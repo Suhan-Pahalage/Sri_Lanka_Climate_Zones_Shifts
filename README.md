@@ -1,4 +1,4 @@
-# Spatio-Temporal Shifts of Climate Zones in Sri Lanka and ML 2050 Projections
+# A Historical Trend Analysis of Spatio-Temporal Shifts in Sri Lanka's Official Climatic Zones and a Machine Learning Framework for 2050 Projections
 
 A historical spatial analysis of climatic zone boundary shifts (1931–2025) and a machine learning framework for projecting climate zones toward 2050 using Random Forest and ConvLSTM deep learning architectures.
 
