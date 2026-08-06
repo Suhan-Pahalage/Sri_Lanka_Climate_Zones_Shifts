@@ -1,0 +1,6 @@
+*.tif 
+*.zip 
+*.lock 
+data/ 
+output/ 
+.ipynb_checkpoints/ 
