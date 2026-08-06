@@ -1,7 +1,6 @@
-# A Historical Trend Analysis of Spatio-Temporal Shifts in Sri Lanka's Official Climatic Zones and a Machine Learning Framework for 2050 Projections
+# Spatio-Temporal Shifts of Climate Zones in Sri Lanka and ML 2050 Projections
 
-A historical spatial analysis of climatic zone boundary shifts (1931–2025) and a machine learning framework for projecting climate zones toward 2050 using Random Forest and ConvLSTM deep learning architectures.
-
+A Historical Trend Analysis of Spatio-Temporal Shifts in Sri Lanka's Official Climatic Zones and a Machine Learning Framework for 2050 Projections
 > B.Sc. (Honours) in Applied Sciences(Undergraduate Final Year Research Project) - Department of Statistics, University of Sri Jayewardenepura, Sri Lanka Carried out in collaboration with the Department of Meteorology, Sri Lanka
 
 ---
@@ -87,5 +86,6 @@ Implemented spatial interpolation methods to estimate rainfall at non-gauge loca
 
 ## Author & Acknowledgements
 
-* **Author:** Undergraduate Student, B.Sc. (Honours) Research Project, Department of Statistics / Applied Sciences, Sri Lanka.
-* **Acknowledgements:** Data provided by gauge station monitoring networks across Sri Lanka (1931–2025).
+* **Author:** Suhan Pahalage, Undergraduate Student, B.Sc. (Honours) in Applied Sciences (Statistics), Department of Statistics, University of Sri Jayewardenepura, Sri Lanka
+* Supervised by Dr.Thiyanga S. Talagala (University of Sri Jayewardenepura) and Mrs.Gayana K. Hendawitharana (Department of Meteorology)
+* **Acknowledgements:** This research was carried out in collaboration with the Department of Meteorology, Sri Lanka, which provided the dataset used in this study.
