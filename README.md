@@ -87,5 +87,5 @@ Implemented spatial interpolation methods to estimate rainfall at non-gauge loca
 ## Author & Acknowledgements
 
 * **Author:** Suhan Pahalage, Undergraduate Student, B.Sc. (Honours) in Applied Sciences (Statistics), Department of Statistics, University of Sri Jayewardenepura, Sri Lanka
-* Supervised by Dr.Thiyanga S. Talagala (University of Sri Jayewardenepura) and Mrs.Gayana K. Hendawitharana (Department of Meteorology)
+*Supervised by Dr.Thiyanga S. Talagala (University of Sri Jayewardenepura) and Mrs.Gayana K. Hendawitharana (Department of Meteorology)
 * **Acknowledgements:** This research was carried out in collaboration with the Department of Meteorology, Sri Lanka, which provided the dataset used in this study.
